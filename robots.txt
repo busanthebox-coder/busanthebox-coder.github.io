@@ -1,1 +1,2 @@
 Sitemap: https://busanthebox-coder.github.io/thebox/sitemap.xml
+Sitemap: https://nimble-dolphin-78eb47.netlify.app/sitemap.xml
